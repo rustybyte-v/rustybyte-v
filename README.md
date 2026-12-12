@@ -13,15 +13,19 @@ I design and build backend systems that process large volumes of data in real ti
 
 ## 🔍 What I’m exploring
 
-**Agentic AI & RAG** · I’m curious about building AI agents, giving them reusable skills and connecting them to tools. I’m especially interested in how agents can use retrieval-augmented generation (RAG) to find the context they need as they work through a task.
+- 🤖 **Agentic AI & RAG** · I’m interested in building AI agents that use tools, reusable skills and retrieval-augmented generation (RAG) to work through complex tasks.
+- 🖥️ **Terminal UIs** · I love building interactive terminal applications with Ratatui in Rust and Bubble Tea in Go.
+- ⚡ **Embedded systems** · I’m exploring how to program microcontrollers with Rust and TinyGo, especially when memory and processing power are limited.
 
-**Terminal UIs** · I love building terminal user interfaces (TUIs) with **Ratatui** in Rust and **Bubble Tea** in Go.
+## 💡 Engineering philosophy
+
+I enjoy making complex systems simple, fast and reliable. I care about thoughtful architecture, clean code, thorough testing and documentation that helps the next person understand why the code works the way it does.
 
 ## 🎮 Side project
 
 I’m building **Totemruf**, a World of Warcraft addon that lets you manage your totems.
 
-## 🌍 A little more about me
+## 🌍 Beyond code
 
 I speak **German, English and Russian**.
 
