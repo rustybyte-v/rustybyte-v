@@ -1,15 +1,16 @@
 # Hey, I’m rustybyte 👋
 
-I’m a **software architect and full-stack developer** based in Frankfurt am Main, Germany. 
-I design and build backend systems that process large volumes of data in real time.
+I’m a **software architect and full-stack developer** based in Frankfurt am Main, Germany. I design and build backend systems that process large volumes of data in real time.
 
-## 🛠️ My tech stack
+## 🛠️ Programming languages
 
-![Java, Go, Rust, Vue.js, Apache Kafka, RabbitMQ, PostgreSQL and AWS](https://skillicons.dev/icons?i=java,go,rust,vue,kafka,rabbitmq,postgres,aws&theme=dark&perline=8)
+![Go, Rust, Java, Kotlin and Python](https://skillicons.dev/icons?i=go,rust,java,kotlin,python&theme=dark)
 
-- **Backend & frontend** · Java, Go, Rust and Vue.js
-- **Event streaming & messaging** · Apache Kafka and RabbitMQ
-- **Database & cloud** · PostgreSQL and AWS
+Over the past few years, I’ve worked with Go, Rust, Java, Kotlin and Python. **Go and Rust have become my favorites.** I like how straightforward Go is and how Rust lets me write fast code with strong safety guarantees.
+
+## 💡 Engineering philosophy
+
+I love building high-performance applications. When I design a system, I also think about the next person who will change it. That’s why I care about clean code, automated tests that catch regressions and documentation that explains the reasoning behind design decisions.
 
 ## 🔍 What I’m exploring
 
@@ -17,13 +18,11 @@ I design and build backend systems that process large volumes of data in real ti
 - 🖥️ **Terminal UIs** · I love building interactive terminal applications with Ratatui in Rust and Bubble Tea in Go.
 - ⚡ **Embedded systems** · I’m exploring how to program microcontrollers with Rust and TinyGo, especially when memory and processing power are limited.
 
-## 💡 Engineering philosophy
-
-I enjoy making complex systems simple, fast and reliable. I care about thoughtful architecture, clean code, thorough testing and documentation that helps the next person understand why the code works the way it does.
-
 ## 🎮 Side project
 
-I’m building **Totemruf**, a World of Warcraft addon that lets you manage your totems.
+I created and released **Totemruf**, a totem management addon for shamans in *World of Warcraft: Forever*. Players can use a customizable radial menu or a totem bar to access their favorite totems.
+
+[Find Totemruf on GitHub](https://github.com/rustybyte-v?tab=repositories&q=totemruf) · [Search CurseForge](https://www.curseforge.com/wow/search?page=1&pageSize=20&sortBy=relevancy&class=addons&search=totemruf)
 
 ## 🌍 Beyond code
 
