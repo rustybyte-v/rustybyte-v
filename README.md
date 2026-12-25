@@ -22,7 +22,7 @@ I love building high-performance applications. When I design a system, I also th
 
 I created and released **Totemruf**, a totem management addon for shamans in *World of Warcraft: Forever*. Players can use a customizable radial menu or a totem bar to access their favorite totems.
 
-[Find Totemruf on GitHub](https://github.com/rustybyte-v?tab=repositories&q=totemruf) · [Search CurseForge](https://www.curseforge.com/wow/search?page=1&pageSize=20&sortBy=relevancy&class=addons&search=totemruf)
+[Search CurseForge](https://www.curseforge.com/wow/search?page=1&pageSize=20&sortBy=relevancy&class=addons&search=totemruf)
 
 ## 🌍 Beyond code
 
